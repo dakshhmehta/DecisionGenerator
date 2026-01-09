@@ -67,13 +67,13 @@ export const useNumberDecision = () => {
       return 'Negative numbers are not allowed';
     }
 
-    // Check range: 1 to 10^8
+    // Check range: 1 to 108
     if (num < 1) {
       return 'Number must be at least 1';
     }
 
-    if (num > 100000000) {
-      return 'Number must not exceed 100,000,000';
+    if (num > 108) {
+      return 'Number must not exceed 108';
     }
 
     return null; // Valid input
