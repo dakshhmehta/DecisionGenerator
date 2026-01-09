@@ -1,34 +1,102 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/**
+ * Main Application Styles
+ * 
+ * Design System:
+ * - Dark mode theme
+ * - Ubuntu font family
+ * - 8px spacing system
+ * - 12px rounded corners
+ * - Soft shadows and transitions
+ */
+
+/* Card Component */
+.card {
+  @apply w-full max-w-md;
+  @apply bg-gray-900 rounded-xl;
+  @apply p-8 md:p-10;
+  @apply shadow-2xl;
+  @apply border border-gray-800;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Input Field */
+.input-field {
+  @apply w-full;
+  @apply bg-gray-800 text-white;
+  @apply border border-gray-700;
+  @apply rounded-lg;
+  @apply px-4 py-3;
+  @apply text-lg;
+  @apply outline-none;
+  @apply transition-all duration-200;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.input-field:focus {
+  @apply border-gray-600 bg-gray-750;
+  @apply ring-2 ring-gray-600/50;
 }
 
-.App-link {
-    color: #61dafb;
+.input-field::placeholder {
+  @apply text-gray-500;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Primary Button */
+.btn-primary {
+  @apply flex-1;
+  @apply bg-white text-gray-900;
+  @apply font-semibold;
+  @apply px-6 py-3;
+  @apply rounded-lg;
+  @apply transition-all duration-200;
+  @apply outline-none;
+}
+
+.btn-primary:hover {
+  @apply bg-gray-200 shadow-lg;
+  @apply transform scale-105;
+}
+
+.btn-primary:active {
+  @apply transform scale-100;
+}
+
+/* Secondary Button */
+.btn-secondary {
+  @apply px-6 py-3;
+  @apply bg-gray-800 text-gray-300;
+  @apply border border-gray-700;
+  @apply font-medium;
+  @apply rounded-lg;
+  @apply transition-all duration-200;
+  @apply outline-none;
+}
+
+.btn-secondary:hover {
+  @apply bg-gray-750 text-white;
+  @apply border-gray-600;
+}
+
+/* Result Card */
+.result-card {
+  @apply p-6 md:p-8;
+  @apply rounded-xl;
+  @apply border-2;
+  @apply text-center;
+  @apply transition-all duration-300;
+  @apply animate-fadeIn;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
 }
