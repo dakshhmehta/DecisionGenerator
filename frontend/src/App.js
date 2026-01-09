@@ -61,7 +61,7 @@ function App() {
             Number Decision
           </h1>
           <p className="text-gray-400 text-sm md:text-base" data-testid="app-description">
-            Enter a number (1-100,000,000) to see the decision
+            Enter a number (1-108) to see the decision
           </p>
         </div>
 
