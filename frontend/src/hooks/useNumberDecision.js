@@ -4,7 +4,7 @@ import { useState } from 'react';
  * Custom hook for Number Decision Algorithm
  * 
  * Algorithm Logic:
- * 1. Takes an integer N (1 to 10^8)
+ * 1. Takes an integer N (1 to 108)
  * 2. Calculates remainder: N mod 12
  * 3. Maps remainder to decision:
  *    - [1,3,7,9] → "Maybe" (Yellow)
