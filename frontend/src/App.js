@@ -105,20 +105,12 @@ function App() {
 
         {/* Result Display */}
         {result && (
-          <div className="mt-8 space-y-4" data-testid="result-container">
+          <div className="mt-8" data-testid="result-container">
             {/* Decision Card */}
             <div className={`result-card ${getResultColorClasses()}`} data-testid="decision-card">
-              <div className="text-4xl md:text-5xl font-bold mb-2" data-testid="decision-text">
+              <div className="text-4xl md:text-5xl font-bold" data-testid="decision-text">
                 {result.decision}
               </div>
-              <div className="text-sm opacity-80" data-testid="calculation-info">
-                {result.number} mod 12 = {result.remainder}
-              </div>
-            </div>
-
-            {/* Algorithm Explanation */}
-            <div className="text-xs text-gray-500 p-4 bg-gray-800/30 rounded-lg border border-gray-700" data-testid="algorithm-info">
-              <strong>Algorithm:</strong> Remainder {result.remainder} maps to "{result.decision}"
             </div>
           </div>
         )}
