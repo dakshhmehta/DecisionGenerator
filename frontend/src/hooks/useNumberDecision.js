@@ -41,7 +41,7 @@ export const useNumberDecision = () => {
   /**
    * Validates input against strict rules:
    * - Must be a valid integer (no decimals)
-   * - Must be between 1 and 10^8 (100,000,000)
+   * - Must be between 1 and 108
    * - Must not be empty or non-numeric
    */
   const validateInput = (value) => {
