@@ -31,7 +31,7 @@
 }
 
 .input-field:focus {
-  @apply border-gray-600 bg-gray-750;
+  @apply border-gray-600 bg-gray-800;
   @apply ring-2 ring-gray-600/50;
 }
 
