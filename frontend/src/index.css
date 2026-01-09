@@ -88,7 +88,7 @@ code {
 
 /* Custom Tailwind Extensions */
 @layer utilities {
-  .bg-gray-750 {
-    background-color: rgb(39 42 52);
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
   }
 }
