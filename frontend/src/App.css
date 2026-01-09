@@ -71,7 +71,7 @@
 }
 
 .btn-secondary:hover {
-  @apply bg-gray-750 text-white;
+  @apply bg-gray-700 text-white;
   @apply border-gray-600;
 }
 
