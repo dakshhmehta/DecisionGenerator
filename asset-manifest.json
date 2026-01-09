@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DecisionGenerator/static/css/main.cbe19bc2.css",
+    "main.js": "/DecisionGenerator/static/js/main.729867cf.js",
+    "index.html": "/DecisionGenerator/index.html",
+    "main.cbe19bc2.css.map": "/DecisionGenerator/static/css/main.cbe19bc2.css.map",
+    "main.729867cf.js.map": "/DecisionGenerator/static/js/main.729867cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cbe19bc2.css",
+    "static/js/main.729867cf.js"
+  ]
+}
