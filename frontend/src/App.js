@@ -5,7 +5,7 @@ import '@/App.css';
  * Main Application Component
  * 
  * Purpose: Minimal algorithm demonstration app
- * Algorithm: N mod 12 → Decision mapping
+ * Algorithm: Secret decision mapping
  * UI: Centered card with input, button, and result display
  */
 function App() {
